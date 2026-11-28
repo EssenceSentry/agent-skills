@@ -7,13 +7,13 @@
 
 **Give the next coding session the decisions that made the current patch make sense.** These skills and helpers let agents retrieve earlier conversations, cite their sources, and prepare context for a handoff between tools.
 
-**[Start with session recall →](skills/session-recall/SKILL.md)** · [Browse the skills](#available-skills) · [Install in Codex](#install-in-codex)
+**[Start with session recall](skills/session-recall/SKILL.md)** · [Watch terminal reattachment](https://github.com/EssenceSentry/ax/blob/main/docs/reattach.md) · [Install in Codex](#install-in-codex)
 
 - **Recover the reasoning behind a change.** Search session evidence and link back to the conversation where a decision was made.
 - **Make a handoff usable.** Carry a bounded account of the work, its sources, and the next step into another session.
 - **Inspect the helper contracts.** Offline tests exercise fake CLI processes, session handling, and failure paths without spending model allowance.
 
-The standalone [ax workbench](https://github.com/EssenceSentry/ax) is the current home for detached commands and terminal reattachment. This repository also retains its earlier ax package and browser interface, documented below.
+For detached commands, captured output, and terminal reattachment, start with the standalone [ax workbench](https://github.com/EssenceSentry/ax#install). Use this repository for session recall and handoff skills. The earlier ax package and browser are documented below for existing users.
 
 ## Available skills
 
